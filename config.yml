@@ -1,0 +1,71 @@
+# Kiek naktu zaidejai turi pramiegoti iki kito sezono.
+# Skaiciuojamas tik tikras nakties praleidimas miegant sezonu pasauliuose.
+# Naturalus dienu praejimas ir laiko keitimas komandomis neskaiciuojami.
+season-duration-slept-days: 30
+
+# Tuscias sarasas reiskia visus iprasto pasaulio (NORMAL) pasaulius.
+# Jei nurodomi pasauliai, sezonu sistema veikia tik juose.
+worlds: []
+
+# Sezonams budingi orai: pereinant i sezona kiekviename pasaulyje
+# nustatoma audros tikimybe. Ziema nuolat sninga visuose biomuose.
+weather:
+  enabled: true
+  storm-chance:
+    spring: 0.28
+    summer: 0.18
+    autumn: 0.38
+    winter: 0.55
+  snow-accumulation: true
+  # Ziema: kas kiek sekundziu rodyti snaiges ir tikrinti sniego kaupimosi vietas.
+  snowfall-interval-seconds: 3
+  snow-particles-per-player: 24
+  snow-accumulation-attempts-per-player: 18
+  # Ne ziema palaipsniui tirpdyti sniega uzkrautuose chunk'uose, isskyrus saltuosius biomus.
+  snow-melting: true
+
+# Ziema uzkrautu chunk'u biomai laikinai keiciami i minecraft:snowy_plains.
+# Originalai saugomi chunk'uose ir atkuriami pasibaigus ziemai, taip pat po perkrovimo.
+# Neuzkrauti chunk'ai pakeiciami arba atkuriami kita karta juos uzkrovus.
+# Sezonines daleles virs lapu bloku; paciu lapu bloku pluginas nekeicia.
+environment:
+  seasonal-foliage-particles: true
+
+# Aplinkos temperatura Celsijaus laipsniais, dar pritaikant biome, auksti,
+# kritulius, pastoge, rubus ir netoliese esancius silumos saltinius.
+temperature:
+  spring-base-c: 12.0
+  summer-base-c: 23.0
+  autumn-base-c: 7.0
+  winter-base-c: -8.0
+  freeze-start-c: 0.0
+  cold-damage-c: -8.0
+  heat-damage-c: 48.0
+  cold-damage-per-hit: 1.0
+  heat-damage-per-hit: 1.0
+  # Vandenyje jaučiama temperatūra sumažėja; žiemą pridedamas papildomas šaltis.
+  water-cooling-c: 10.0
+  winter-water-extra-c: 12.0
+  # Išlipęs iš vandens žaidėjas kurį laiką lieka šlapias ir vėsta.
+  wet-duration-seconds: 60
+  wet-cooling-c: 4.0
+
+# Tikimybe, kad naturaliai ivykes paselio augimo bandymas bus sekmingas.
+# Ziema atviri paseliai visada sustabdomi; po stogu jiems dar reikia silumos.
+crop-growth:
+  spring: 0.80
+  summer: 1.00
+  autumn: 0.55
+  winter: 0.20
+
+# Naudingos sezonu mechanikos: bites spartina paselius, vasara greiciau auga
+# veisiami gyvunai, o rudeni buna papildomo derliaus tikimybe.
+seasonal-benefits:
+  spring:
+    bee-pollination: true
+    bee-pollination-radius: 8
+    bee-growth-bonus: 0.20
+  summer:
+    livestock-growth-multiplier: 0.50
+  autumn:
+    harvest-bonus-chance: 0.25

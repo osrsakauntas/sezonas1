@@ -1,0 +1,16 @@
+name: LietuviskiMetuLaikai
+version: 1.0.0
+main: lt.kodari.metulaikai.MetuLaikuPlugin
+api-version: '1.21'
+author: Kodari
+description: Keturi sezonai, sniegas, sezoninis pasėlių augimas ir žaidėjų temperatūra.
+softdepend: [PlaceholderAPI]
+commands:
+  metu:
+    description: Rodo sezoną ir informaciją arba leidžia administruoti metų laikus.
+    usage: '§5✦ §dMetų laikai §8» §7Naudojimas: §f/metu [status|info|kita|nustatyti <pavasaris|vasara|ruduo|ziema>]'
+    aliases: [seasons, sezonai]
+permissions:
+  metulaikai.admin:
+    description: Leidžia keisti ir perjungti sezoną.
+    default: op
